@@ -103,7 +103,7 @@ export default function App() {
             <span className="accent">Mohammed</span>
           </h1>
           <p className="intro">
-            First-year Computer Science student building clean web applications, thoughtful UI/UX
+            Second-year (S4) Computer Science student building clean web applications, thoughtful UI/UX
             concepts, and Python utilities while learning and contributing with the μLearn community.
           </p>
           <div className="hero-actions">
@@ -218,7 +218,7 @@ export default function App() {
               <div className="timeline-item">
                 <strong>B.Tech in Computer Science &amp; Engineering</strong>
                 <span>Adi Shankara Institute of Engineering and Technology (ASI)</span>
-                <p>1st Year Student · Actively exploring software engineering, UI/UX, and game development.</p>
+                <p>2nd Year (S4) Student · Actively exploring software engineering, UI/UX, and game development.</p>
               </div>
             </div>
             <div className="resume-card">
